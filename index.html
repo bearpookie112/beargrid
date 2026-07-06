@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Beargrid — Brand &amp; Digital Studio</title>
+<meta name="description" content="Beargrid is a brand and digital studio helping small businesses look and communicate like the best version of themselves." />
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Lucide icons -->
+<script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ── NAV ── -->
+<header class="site-header" id="site-header">
+  <div class="container header-inner">
+    <button class="logo" data-scroll="hero">
+      Bear<span class="accent-text">grid</span>
+    </button>
+
+    <!-- Desktop nav -->
+    <nav class="nav-desktop">
+      <button class="nav-link" data-scroll="services">Services</button>
+      <button class="nav-link" data-scroll="about">About</button>
+      <button class="nav-link" data-scroll="contact">Contact</button>
+      <button class="btn btn-primary" data-scroll="contact">Get in touch</button>
+    </nav>
+
+    <!-- Mobile hamburger -->
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <i data-lucide="menu" id="icon-menu"></i>
+      <i data-lucide="x" id="icon-close" style="display:none"></i>
+    </button>
+  </div>
+
+  <!-- Mobile drawer -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <button class="mobile-link" data-scroll="services">Services</button>
+    <button class="mobile-link" data-scroll="about">About</button>
+    <button class="mobile-link" data-scroll="contact">Contact</button>
+    <button class="btn btn-primary btn-block" data-scroll="contact">Get in touch</button>
+  </div>
+</header>
+
+<!-- ── HERO ── -->
+<section id="hero" class="hero">
+  <div class="hero-left">
+    <p class="eyebrow">Brand &amp; Digital Studio</p>
+    <h1 class="hero-title">
+      Work that<br />
+      <em class="accent-text">earns trust</em><br />
+      from day one.
+    </h1>
+    <p class="hero-sub">
+      We help small businesses look and communicate like the best version
+      of themselves — so the right customers find you, and stay.
+    </p>
+    <div class="hero-actions">
+      <button class="btn btn-primary" data-scroll="contact">
+        Start a project <i data-lucide="arrow-right" class="icon-sm"></i>
+      </button>
+      <button class="btn btn-outline" data-scroll="services">
+        See our services
+      </button>
+    </div>
+
+    <div class="stats-strip">
+      <div class="stat">
+        <p class="stat-num">14+</p>
+        <p class="stat-label">Years in business</p>
+      </div>
+      <div class="stat">
+        <p class="stat-num">200+</p>
+        <p class="stat-label">Projects delivered</p>
+      </div>
+      <div class="stat">
+        <p class="stat-num">98%</p>
+        <p class="stat-label">Client retention</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <img
+      src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=900&h=1200&fit=crop&auto=format"
+      alt="Modern creative workspace with warm afternoon light"
+      class="hero-img"
+    />
+    <div class="hero-img-overlay"></div>
+    <div class="quote-card">
+      <p class="quote-text">"Beargrid transformed how we present ourselves. Bookings tripled in the first quarter."</p>
+      <p class="quote-author">— Sarah Chen, Northbrook Bakery</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── SERVICES ── -->
+<section id="services" class="services">
+  <div class="container">
+    <div class="services-header">
+      <div>
+        <p class="eyebrow">What we do</p>
+        <h2 class="section-title">Services</h2>
+      </div>
+      <p class="services-intro">
+        Whether you need a complete brand overhaul or just a better website,
+        we offer focused engagements sized to match your ambition.
+      </p>
+    </div>
+
+    <div class="services-list" id="services-list"></div>
+  </div>
+</section>
+
+<!-- ── ABOUT / PROCESS ── -->
+<section id="about" class="about">
+  <div class="container about-grid">
+    <div>
+      <p class="eyebrow">Our approach</p>
+      <h2 class="section-title">Honest work.<br />No surprises.</h2>
+      <p class="about-text">
+        We're a small studio, which means you work directly with the people
+        doing the work — not account managers. Every project comes with a
+        fixed scope, plain-language contract, and a communication rhythm
+        that keeps you informed without burying you in updates.
+      </p>
+      <p class="about-text">
+        We take on a limited number of clients each quarter so we can give
+        each one the attention they deserve.
+      </p>
+    </div>
+
+    <div class="process-card">
+      <h3 class="process-title">How a typical project unfolds</h3>
+      <ol class="process-steps" id="process-steps"></ol>
+      <div class="process-footer">
+        <i data-lucide="check-circle" class="icon-sm accent-text"></i>
+        Typical project timeline: 4–8 weeks
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CONTACT ── -->
+<section id="contact" class="contact">
+  <div class="container contact-grid">
+    <div>
+      <p class="eyebrow">Let's talk</p>
+      <h2 class="section-title">Ready to start something?</h2>
+      <p class="contact-sub">
+        Tell us a little about your business and what you're hoping to
+        achieve. We'll get back to you within one business day.
+      </p>
+
+      <div class="contact-info">
+        <div class="contact-info-item">
+          <i data-lucide="mail" class="icon-sm accent-text"></i>
+          <span>beargridmail@gmail.com</span>
+        </div>
+        <div class="contact-info-item">
+          <i data-lucide="map-pin" class="icon-sm accent-text"></i>
+          <span>Located in Algeria</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form-wrap">
+      <form id="contact-form" class="contact-form">
+        <div class="form-row">
+          <div class="form-field">
+            <label for="name">Your name</label>
+            <input required type="text" id="name" name="name" placeholder="Jane Smith" />
+          </div>
+          <div class="form-field">
+            <label for="email">Email address</label>
+            <input required type="email" id="email" name="email" placeholder="jane@example.com" />
+          </div>
+        </div>
+
+        <div class="form-field">
+          <label for="service">Service interested in</label>
+          <select id="service" name="service">
+            <option value="">Select a service…</option>
+            <option value="Strategy & Planning">Strategy &amp; Planning</option>
+            <option value="Design & Identity">Design &amp; Identity</option>
+            <option value="Web & Digital">Web &amp; Digital</option>
+            <option value="Ongoing Support">Ongoing Support</option>
+            <option value="Not sure yet">Not sure yet</option>
+          </select>
+        </div>
+
+        <div class="form-field">
+          <label for="message">Tell us about your project</label>
+          <textarea required rows="4" id="message" name="message" placeholder="Share a bit about your business, what you're hoping to achieve, and any timing considerations…"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-accent btn-block" id="submit-btn">
+          <span id="submit-label">Send message</span>
+          <i data-lucide="arrow-right" class="icon-sm" id="submit-icon"></i>
+        </button>
+      </form>
+
+      <div id="form-success" class="form-success" hidden>
+        <i data-lucide="check-circle" class="icon-lg accent-text"></i>
+        <h3>Message received!</h3>
+        <p>We'll be in touch within one business day.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ── FOOTER ── -->
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <span class="footer-logo">Beargrid</span>
+    <span class="footer-copy">© <span id="year"></span> Beargrid. All rights reserved.</span>
+    <div class="footer-links">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Accessibility</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
